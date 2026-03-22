@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlueInsurance | Protect What Matters</title>
+  <meta name="description" content="BlueInsurance offers trusted short-term insurance for car, home, business, and lifestyle with fast digital claims and 24/7 emergency support." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-mark">BI</div>
+        <div>
+          <p class="brand-name">BlueInsurance</p>
+          <p class="brand-sub">Short-Term Cover You Can Trust</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#products">Products</a>
+        <a href="#claims">Claims</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-outline" href="#quote">Get a Quote</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="pill">Trusted by 250,000+ policyholders</p>
+          <h1>Insurance that moves at your speed.</h1>
+          <p class="lead">Protect your car, home, business and valuables with flexible short-term policies, transparent pricing, and 24/7 support.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#quote">Start My Quote</a>
+            <a class="btn btn-secondary" href="#claims">Submit a Claim</a>
+          </div>
+          <div class="trust-row">
+            <div><strong>4.8/5</strong><span>Customer Rating</span></div>
+            <div><strong>12 min</strong><span>Avg Quote Time</span></div>
+            <div><strong>24/7</strong><span>Emergency Assist</span></div>
+          </div>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <div class="graphic"></div>
+          <h3>Fast Cover Activation</h3>
+          <p>Get insured online in minutes and track everything from one secure dashboard.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="section">
+      <div class="container">
+        <h2>Coverage built around your life</h2>
+        <p class="section-sub">Choose from smart products designed for South African short-term insurance needs.</p>
+        <div class="cards-4">
+          <article class="product-card"><h3>Car Insurance</h3><p>Comprehensive, third-party, and value-added roadside assistance.</p></article>
+          <article class="product-card"><h3>Home Insurance</h3><p>Buildings and household contents cover with optional flood protection.</p></article>
+          <article class="product-card"><h3>Business Insurance</h3><p>Protect stock, equipment, premises, and interruption risks.</p></article>
+          <article class="product-card"><h3>Portable Valuables</h3><p>Phones, laptops, and personal items covered while on the move.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="quote" class="section section-alt">
+      <div class="container quote-grid">
+        <div>
+          <h2>Get a quick estimate</h2>
+          <p class="section-sub">Answer a few questions and we’ll prepare your personalized quote.</p>
+          <ul class="check-list">
+            <li>No paperwork to start</li>
+            <li>Monthly and annual payment options</li>
+            <li>Instant support if you get stuck</li>
+          </ul>
+        </div>
+        <form class="quote-form" onsubmit="event.preventDefault(); alert('Demo form submitted.');">
+          <label>Full Name<input type="text" placeholder="Jane Doe" required></label>
+          <label>Email<input type="email" placeholder="jane@email.com" required></label>
+          <label>Cover Type
+            <select required>
+              <option value="">Select</option>
+              <option>Car Insurance</option>
+              <option>Home Insurance</option>
+              <option>Business Insurance</option>
+              <option>Portable Valuables</option>
+            </select>
+          </label>
+          <button class="btn btn-primary" type="submit">Generate Demo Quote</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="claims" class="section">
+      <div class="container">
+        <h2>Claims made simple</h2>
+        <div class="steps">
+          <div><span>1</span><h4>Report Incident</h4><p>Log your claim online or via support hotline.</p></div>
+          <div><span>2</span><h4>Upload Proof</h4><p>Send photos/docs through secure digital upload.</p></div>
+          <div><span>3</span><h4>Track Progress</h4><p>Get real-time updates until settlement.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt">
+      <div class="container testimonial-wrap">
+        <div>
+          <h2>Why BlueInsurance?</h2>
+          <p class="section-sub">We blend modern digital service with experienced underwriting and claims teams.</p>
+        </div>
+        <blockquote>
+          “BlueInsurance handled my claim in under 48 hours. The process was clear and stress-free.”
+          <cite>— Lerato M., Johannesburg</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <h2>Frequently asked questions</h2>
+        <div class="faq">
+          <details><summary>How quickly can I get covered?</summary><p>Most online applications are activated the same day once verification is complete.</p></details>
+          <details><summary>Can I adjust my policy later?</summary><p>Yes. You can adjust limits, add items, or change payment options through support.</p></details>
+          <details><summary>What if I need emergency help at night?</summary><p>Our emergency assist team is available 24/7 for urgent incidents.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand-name">BlueInsurance</p>
+        <p>Reliable short-term insurance with modern digital service.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>support@blueinsurance.example</p>
+        <p>0860 000 000</p>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <p>Terms & Conditions</p>
+        <p>Privacy Policy</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
