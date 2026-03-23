@@ -49,6 +49,10 @@ h2 { margin: 0 0 8px; font-size: 1.9rem; }
 .section-sub { margin: 0 0 20px; color: var(--muted); }
 .cards-4 { display: grid; grid-template-columns: repeat(4,1fr); gap: 14px; }
 .product-card { background: var(--card); border:1px solid var(--border); border-radius: 14px; padding: 16px; box-shadow: var(--shadow); }
+.quote-entry-cards{margin-top:8px}
+.quote-entry{display:flex;flex-direction:column;gap:10px}
+.entry-pic{height:110px;border-radius:12px;background:linear-gradient(135deg,#dce9ff,#a8cbff);display:grid;place-items:center;font-size:42px}
+.quote-entry .btn{margin-top:auto}
 
 /* Quote flow */
 .flow-layout { display: grid; grid-template-columns: 320px 1fr; gap: 16px; align-items: start; }

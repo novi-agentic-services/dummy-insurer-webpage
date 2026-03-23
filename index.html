@@ -70,38 +70,13 @@
 
     <section id="quote-flow" class="section section-alt">
       <div class="container">
-        <h2>Instant digital quote flow</h2>
-        <p class="section-sub">Complete vehicle, buildings, contents, and pet quote journeys in one guided experience.</p>
-
-        <div class="flow-layout">
-          <aside class="flow-sidebar">
-            <h3>Pick your quote flow</h3>
-            <div class="flow-picker" role="tablist" aria-label="Quote type selector">
-              <button class="flow-tab active" data-flow="vehicle" role="tab" aria-selected="true">Vehicle Quote</button>
-              <button class="flow-tab" data-flow="buildings" role="tab" aria-selected="false">Buildings Quote</button>
-              <button class="flow-tab" data-flow="contents" role="tab" aria-selected="false">Contents Quote</button>
-              <button class="flow-tab" data-flow="pet" role="tab" aria-selected="false">Pet Insurance Quote</button>
-            </div>
-            <div class="flow-meta">
-              <p><strong>Current flow:</strong> <span id="currentFlowLabel">Vehicle Quote</span></p>
-              <p><strong>Progress:</strong> <span id="currentFlowProgress">Step 1 of 3</span></p>
-            </div>
-          </aside>
-
-          <section class="flow-main">
-            <div class="progress-wrap"><div id="flowProgressBar" class="progress-bar"></div></div>
-
-            <form id="quoteWizard" class="quote-form" onsubmit="event.preventDefault();">
-              <div id="step-1" class="flow-step active"></div>
-              <div id="step-2" class="flow-step"></div>
-              <div id="step-3" class="flow-step"></div>
-
-              <div class="wizard-actions">
-                <button type="button" class="btn btn-secondary" id="backBtn" disabled>Back</button>
-                <button type="button" class="btn btn-primary" id="nextBtn">Next</button>
-              </div>
-            </form>
-          </section>
+        <h2>Start a detailed quote journey</h2>
+        <p class="section-sub">Each product now has a full page-by-page quote flow with richer questions, visual guidance, and clearer review before submission.</p>
+        <div class="cards-4 quote-entry-cards">
+          <article class="product-card quote-entry"><div class="entry-pic">🚗</div><h3>Vehicle Quote</h3><p>Driver profile, vehicle usage, security, excess options, and claims history.</p><a class="btn btn-primary" href="quote-vehicle.html">Start Vehicle Quote</a></article>
+          <article class="product-card quote-entry"><div class="entry-pic">🏠</div><h3>Buildings Quote</h3><p>Property construction, occupancy, location risk, security, and optional extras.</p><a class="btn btn-primary" href="quote-buildings.html">Start Buildings Quote</a></article>
+          <article class="product-card quote-entry"><div class="entry-pic">🛋️</div><h3>Contents Quote</h3><p>Household assets, high-value items, theft protections, and portable possessions.</p><a class="btn btn-primary" href="quote-contents.html">Start Contents Quote</a></article>
+          <article class="product-card quote-entry"><div class="entry-pic">🐾</div><h3>Pet Insurance Quote</h3><p>Pet profile, medical history, wellness preferences, and cover level selection.</p><a class="btn btn-primary" href="quote-pet.html">Start Pet Quote</a></article>
         </div>
       </div>
     </section>
@@ -148,6 +123,5 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
 </body>
 </html>

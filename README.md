@@ -15,8 +15,15 @@ Professional, single-page short-term insurer homepage built for **Cloudflare Pag
 - Sticky top navigation
 - Hero with trust metrics + CTAs
 - Product coverage cards
-- Quote form area
+- Dedicated quote-entry section
 - Claims process steps
-- Testimonial / trust section
 - FAQ
 - Professional footer
+
+## Dedicated detailed quote pages
+- `quote-vehicle.html`
+- `quote-buildings.html`
+- `quote-contents.html`
+- `quote-pet.html`
+
+Each quote page is page-by-page (multi-step), with larger question sets, progress tracking, friendly visuals, and a review/estimate step.
