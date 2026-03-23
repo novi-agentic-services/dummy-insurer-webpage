@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BlueInsurance | Protect What Matters</title>
-  <meta name="description" content="BlueInsurance offers trusted short-term insurance for car, home, business, and lifestyle with fast digital claims and 24/7 emergency support." />
+  <meta name="description" content="BlueInsurance offers trusted short-term insurance for car, buildings, contents and pet cover with fast digital claims and 24/7 support." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -22,11 +22,11 @@
       </div>
       <nav class="nav">
         <a href="#products">Products</a>
+        <a href="#quote-flow">Quote Flow</a>
         <a href="#claims">Claims</a>
-        <a href="#about">About</a>
         <a href="#faq">FAQ</a>
       </nav>
-      <a class="btn btn-outline" href="#quote">Get a Quote</a>
+      <a class="btn btn-outline" href="#quote-flow">Start Quote</a>
     </div>
   </header>
 
@@ -36,9 +36,9 @@
         <div>
           <p class="pill">Trusted by 250,000+ policyholders</p>
           <h1>Insurance that moves at your speed.</h1>
-          <p class="lead">Protect your car, home, business and valuables with flexible short-term policies, transparent pricing, and 24/7 support.</p>
+          <p class="lead">Protect your car, home, contents and pets with flexible short-term policies, transparent pricing, and 24/7 support.</p>
           <div class="hero-cta">
-            <a class="btn btn-primary" href="#quote">Start My Quote</a>
+            <a class="btn btn-primary" href="#quote-flow">Start My Quote</a>
             <a class="btn btn-secondary" href="#claims">Submit a Claim</a>
           </div>
           <div class="trust-row">
@@ -60,39 +60,49 @@
         <h2>Coverage built around your life</h2>
         <p class="section-sub">Choose from smart products designed for South African short-term insurance needs.</p>
         <div class="cards-4">
-          <article class="product-card"><h3>Car Insurance</h3><p>Comprehensive, third-party, and value-added roadside assistance.</p></article>
-          <article class="product-card"><h3>Home Insurance</h3><p>Buildings and household contents cover with optional flood protection.</p></article>
-          <article class="product-card"><h3>Business Insurance</h3><p>Protect stock, equipment, premises, and interruption risks.</p></article>
-          <article class="product-card"><h3>Portable Valuables</h3><p>Phones, laptops, and personal items covered while on the move.</p></article>
+          <article class="product-card"><h3>Vehicle Insurance</h3><p>Comprehensive, third-party, and value-added roadside assistance.</p></article>
+          <article class="product-card"><h3>Buildings Insurance</h3><p>Protect your property structure against fire, weather and burst pipes.</p></article>
+          <article class="product-card"><h3>Contents Insurance</h3><p>Cover your household items and valuables inside your home.</p></article>
+          <article class="product-card"><h3>Pet Insurance</h3><p>Vet bills, accident cover and wellness benefits for your pets.</p></article>
         </div>
       </div>
     </section>
 
-    <section id="quote" class="section section-alt">
-      <div class="container quote-grid">
-        <div>
-          <h2>Get a quick estimate</h2>
-          <p class="section-sub">Answer a few questions and we’ll prepare your personalized quote.</p>
-          <ul class="check-list">
-            <li>No paperwork to start</li>
-            <li>Monthly and annual payment options</li>
-            <li>Instant support if you get stuck</li>
-          </ul>
+    <section id="quote-flow" class="section section-alt">
+      <div class="container">
+        <h2>Instant digital quote flow</h2>
+        <p class="section-sub">Complete vehicle, buildings, contents, and pet quote journeys in one guided experience.</p>
+
+        <div class="flow-layout">
+          <aside class="flow-sidebar">
+            <h3>Pick your quote flow</h3>
+            <div class="flow-picker" role="tablist" aria-label="Quote type selector">
+              <button class="flow-tab active" data-flow="vehicle" role="tab" aria-selected="true">Vehicle Quote</button>
+              <button class="flow-tab" data-flow="buildings" role="tab" aria-selected="false">Buildings Quote</button>
+              <button class="flow-tab" data-flow="contents" role="tab" aria-selected="false">Contents Quote</button>
+              <button class="flow-tab" data-flow="pet" role="tab" aria-selected="false">Pet Insurance Quote</button>
+            </div>
+            <div class="flow-meta">
+              <p><strong>Current flow:</strong> <span id="currentFlowLabel">Vehicle Quote</span></p>
+              <p><strong>Progress:</strong> <span id="currentFlowProgress">Step 1 of 3</span></p>
+            </div>
+          </aside>
+
+          <section class="flow-main">
+            <div class="progress-wrap"><div id="flowProgressBar" class="progress-bar"></div></div>
+
+            <form id="quoteWizard" class="quote-form" onsubmit="event.preventDefault();">
+              <div id="step-1" class="flow-step active"></div>
+              <div id="step-2" class="flow-step"></div>
+              <div id="step-3" class="flow-step"></div>
+
+              <div class="wizard-actions">
+                <button type="button" class="btn btn-secondary" id="backBtn" disabled>Back</button>
+                <button type="button" class="btn btn-primary" id="nextBtn">Next</button>
+              </div>
+            </form>
+          </section>
         </div>
-        <form class="quote-form" onsubmit="event.preventDefault(); alert('Demo form submitted.');">
-          <label>Full Name<input type="text" placeholder="Jane Doe" required></label>
-          <label>Email<input type="email" placeholder="jane@email.com" required></label>
-          <label>Cover Type
-            <select required>
-              <option value="">Select</option>
-              <option>Car Insurance</option>
-              <option>Home Insurance</option>
-              <option>Business Insurance</option>
-              <option>Portable Valuables</option>
-            </select>
-          </label>
-          <button class="btn btn-primary" type="submit">Generate Demo Quote</button>
-        </form>
       </div>
     </section>
 
@@ -104,19 +114,6 @@
           <div><span>2</span><h4>Upload Proof</h4><p>Send photos/docs through secure digital upload.</p></div>
           <div><span>3</span><h4>Track Progress</h4><p>Get real-time updates until settlement.</p></div>
         </div>
-      </div>
-    </section>
-
-    <section id="about" class="section section-alt">
-      <div class="container testimonial-wrap">
-        <div>
-          <h2>Why BlueInsurance?</h2>
-          <p class="section-sub">We blend modern digital service with experienced underwriting and claims teams.</p>
-        </div>
-        <blockquote>
-          “BlueInsurance handled my claim in under 48 hours. The process was clear and stress-free.”
-          <cite>— Lerato M., Johannesburg</cite>
-        </blockquote>
       </div>
     </section>
 
@@ -150,5 +147,7 @@
       </div>
     </div>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
